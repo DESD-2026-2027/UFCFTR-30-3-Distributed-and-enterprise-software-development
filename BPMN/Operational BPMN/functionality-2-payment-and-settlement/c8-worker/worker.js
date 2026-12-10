@@ -72,8 +72,6 @@ worker('inform-item-unavailable', async (v) => { await send('item-unavailable-no
 // message end event at the end of the Payment pool -> starts Settlement
 worker('request-settlement', async (v) => {
   await send('settlement-requested', v, {
-    producers: v.producers,
-    commissionRate: v.commissionRate,
     itemSubtotal: v.itemSubtotal,
     deliveryTotal: v.deliveryTotal,
     commission: v.commission,

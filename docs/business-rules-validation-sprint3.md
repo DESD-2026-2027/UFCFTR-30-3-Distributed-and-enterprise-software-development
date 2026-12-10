@@ -1,13 +1,15 @@
 # Sprint 3 business-rule verification — Fares
 
-**Project:** Group 41 | **Review state:** Local evidence and source audit; not all cases pass.
+**Project:** Group 41 | **Review state:** Historical local evidence and source audit; latest team implementation not independently verified.
+
+> **Review update (10 December 2026):** The team-supplied final `business-rules.md` supersedes the earlier proposed rules. This audit records the previous local JavaScript/BPMN snapshot and its captured results, not verification of the team's latest Python workers or revised subprocesses. The local `worker.js` modification in commit `b086955` is being withdrawn from PR #26 at the team's request; the settlement figures below describe the earlier modified local run only. The new BR-16 (15-minute checkout timeout) and the team's Python-worker/exception-test claims require verification against the current shared implementation and evidence. The team document's 5% item-only commission and three technical retries after the initial call are consistent with the earlier policy.
 
 ## Basis
 
 - `Basket-checkout-Final (1).bpmn`, `workers.js` and the checkout forms.
 - `BPMN/Operational BPMN/functionality-2-payment-and-settlement/bpmn/payment-and-settlement.bpmn`, `c8-worker/worker.js`, `c8-worker/start.js`.
 - Local `Full_Test_Results.json` from the uploaded DESD_Project.zip (before checkout confirmation), and supplied Tasklist/Operate screenshots. The happy settlement is from the local two-line change in PR #26; not a new run.
-- `docs/business-rules.md` Sprint 3 proposed rules.
+- Earlier Sprint 3 proposed rules (now superseded by the team-supplied final `docs/business-rules.md`).
 
 ## Rule-by-rule assessment
 
@@ -28,6 +30,7 @@
 | BR-13 | F2 `Deduct`, `Gateway_0ikljwa`, `Confirm`, `Receipt`, `Notify` | Happy approved and stockOk=true with settlement completed. Stock deduction, marking confirmed, notification workers are simulations/placeholders; no real atomic write. | Partial |
 | BR-14 | F1 `normalizePence`, F2 `Calc`, `Task_Calculate_Settlement` | 6500p = 6000p + 500p; 6500p = 300p + 6200p. Only supplied fixture tested; F1 uses integer-pence convention. | Pass (sample) |
 | BR-15 | F2 `Gateway_0ikljwa` → `Activity_0ech7b5` → `Activity_1qkq8i4` → `Event_0dvsxnp` | Out-of-stock run approved, stockOk=false, payment workflow completed and no matching Settlement record in export. void-payment returns {}; reversal and failure outcome unverified. | Partial |
+| BR-16 (new) | Team final business rules, Functionality 1 checkout user-task timeouts | The team specifies a 15-minute timeout for amendment, fulfilment choice and order confirmation. The earlier local export does not establish these timeout paths. | Not independently verified |
 
 ## Retry decision and boundary cases
 

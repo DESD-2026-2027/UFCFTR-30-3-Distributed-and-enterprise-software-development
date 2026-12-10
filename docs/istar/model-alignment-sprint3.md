@@ -1,12 +1,14 @@
 # Sprint 3 i* model alignment — Marketplace and Payment Service
 
+> **Review update (10 December 2026):** Both the SD and corrected SR were imported and exported in piStar. Rayyan’s review of the shared i* models has not yet been confirmed. This mapping was prepared against the earlier operational BPMN snapshot; check it against the team’s latest subprocesses and BR-16 (15-minute checkout timeout) before merge. The new timeout rule is not independently traced to an element in these models. The team-supplied final `business-rules.md` takes precedence.
+
 ## Model changes
 
 The supplied `SR-model-usecase2.txt` is a piStar 2.1.0 / iStar 2.0 JSON export. It contains 4 actors, 59 internal intentional elements and 20 dependencies. The Payment Service is a collapsed black box with no internal nodes. No separate editable SD export was supplied; the simplified SD is therefore derived from the 20 explicit dependency records in the SR, rather than claimed as an edit of a missing SD source. The original SR file remains unchanged.
 
 - `SD-model-sprint3-fares.txt`: 4 actors, no internal nodes, 20 original dependencies redirected to actors. D7 is mentioned in the source description but not present as a dependency record and is not invented. D8, D18 and D19 remain as wider-scope dependencies.
 - `SR-model-sprint3-fares.txt`: Marketplace reduced from 30 to 20 intentional elements by grouping detailed steps, preserving the cross-actor dependencies and relevant quality goals. Payment Service gets three core elements (payment result, order-referenced request, service availability) because the supplied model had none. Customer and Producer internals remain unchanged for Rayyan to review separately.
-- The proposed models use the same export structure and dependency-link convention as the original. JSON, IDs, and link endpoints have been checked programmatically. The SD was imported and exported in piStar. The first SR import reported three invalid refinements of the D9 depender element. D9 now uses the Marketplace actor as its source, preserving the dependency on customer order placement and all three internal checkout refinements. Static endpoint and depender/refinement/contribution checks pass; the corrected SR still requires a fresh piStar import and visual review.
+- The proposed models use the same export structure and dependency-link convention as the original. JSON, IDs, and link endpoints have been checked programmatically. The SD was imported and exported in piStar. The first SR import reported three invalid refinements of the D9 depender element. D9 now uses the Marketplace actor as its source, preserving the dependency on customer order placement and all three internal checkout refinements. Static endpoint and depender/refinement/contribution checks pass; the corrected SR was subsequently imported and exported in piStar. Peer review with Rayyan and alignment to the latest team BPMN remain pending.
 
 ## Marketplace / Payment Service mapping
 
