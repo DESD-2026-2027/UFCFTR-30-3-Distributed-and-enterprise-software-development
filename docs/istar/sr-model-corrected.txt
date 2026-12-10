@@ -1,0 +1,1813 @@
+{
+  "actors": [
+    {
+      "id": "cu",
+      "text": "Customer",
+      "type": "istar.Actor",
+      "x": 20,
+      "y": 30,
+      "customProperties": {
+        "Description": "SH1 individual customers, SH2 community groups, SH3 restaurants and cafés"
+      },
+      "nodes": [
+        {
+          "id": "c_root",
+          "text": "Check out a multi-producer basket",
+          "type": "istar.Task",
+          "x": 1120,
+          "y": 80,
+          "customProperties": {
+            "Description": "SR only · root of the customer's checkout"
+          }
+        },
+        {
+          "id": "c_sg1",
+          "text": "Convenient buying",
+          "type": "istar.Quality",
+          "x": 2500,
+          "y": 110,
+          "customProperties": {
+            "Description": "SG1 · FR1"
+          }
+        },
+        {
+          "id": "c_sg3",
+          "text": "Clear supplier information",
+          "type": "istar.Quality",
+          "x": 1440,
+          "y": 360,
+          "customProperties": {
+            "Description": "SG3 · FR7"
+          }
+        },
+        {
+          "id": "c_sg6",
+          "text": "Low administration across many suppliers",
+          "type": "istar.Quality",
+          "x": 1140,
+          "y": 360,
+          "customProperties": {
+            "Description": "SG6 · from SH3 · FR9"
+          }
+        },
+        {
+          "id": "c_g1",
+          "text": "Add products from one or more producers to one basket",
+          "type": "istar.Goal",
+          "x": 300,
+          "y": 220,
+          "customProperties": {
+            "Description": "G1 · FR1, FR4"
+          }
+        },
+        {
+          "id": "c_amend",
+          "text": "Amend basket if items are unavailable",
+          "type": "istar.Task",
+          "x": 560,
+          "y": 360,
+          "customProperties": {
+            "Description": "Camunda: Customer Cart Amendment Form · FR3"
+          }
+        },
+        {
+          "id": "c_choose",
+          "text": "Choose delivery or collection",
+          "type": "istar.Task",
+          "x": 800,
+          "y": 360,
+          "customProperties": {
+            "Description": "Camunda: Delivery or Collection Selection Form · FR6"
+          }
+        },
+        {
+          "id": "c_g4",
+          "text": "Pay and receive order confirmation",
+          "type": "istar.Goal",
+          "x": 2060,
+          "y": 220,
+          "customProperties": {
+            "Description": "G4 · FR12 to FR15, FR20"
+          }
+        },
+        {
+          "id": "c_add",
+          "text": "Add products to basket",
+          "type": "istar.Task",
+          "x": 300,
+          "y": 360,
+          "customProperties": {
+            "Description": "FR1 · US1"
+          }
+        },
+        {
+          "id": "c_pay",
+          "text": "Pay for the order",
+          "type": "istar.Task",
+          "x": 1940,
+          "y": 360,
+          "customProperties": {
+            "Description": "BPMN Customer lane"
+          }
+        },
+        {
+          "id": "c_sg5",
+          "text": "Reliable, consistent supply",
+          "type": "istar.Quality",
+          "x": 40,
+          "y": 480,
+          "customProperties": {
+            "Description": "SG5 · from SH2 · FR2"
+          }
+        },
+        {
+          "id": "c_g2",
+          "text": "Have the basket accepted (stock confirmed)",
+          "type": "istar.Goal",
+          "x": 560,
+          "y": 220,
+          "customProperties": {
+            "Description": "G2 · FR2, FR3"
+          }
+        },
+        {
+          "id": "c_g3",
+          "text": "Know the delivery or collection arrangements",
+          "type": "istar.Goal",
+          "x": 800,
+          "y": 220,
+          "customProperties": {
+            "Description": "G3 · FR5 to FR7"
+          }
+        },
+        {
+          "id": "c_split",
+          "text": "Order split by producer",
+          "type": "istar.Goal",
+          "x": 1040,
+          "y": 220,
+          "customProperties": {
+            "Description": "From SH3 · FR9"
+          }
+        },
+        {
+          "id": "c_review",
+          "text": "Review and confirm order",
+          "type": "istar.Task",
+          "x": 1280,
+          "y": 220,
+          "customProperties": {
+            "Description": "FR7, FR8"
+          }
+        },
+        {
+          "id": "c_reenter",
+          "text": "Re-enter payment details after a decline",
+          "type": "istar.Task",
+          "x": 2200,
+          "y": 360,
+          "customProperties": {
+            "Description": "BPMN: Re-enters payment details / Sends new payment details · Camunda: Payment Declined - Retry Form · FR15"
+          }
+        },
+        {
+          "id": "c_enter",
+          "text": "Enter payment details",
+          "type": "istar.Task",
+          "x": 2300,
+          "y": 500,
+          "customProperties": {
+            "Description": "BPMN: Send payment detail · Camunda: Payment Entry Form · FR12"
+          }
+        },
+        {
+          "id": "c_conf",
+          "text": "Order confirmed",
+          "type": "istar.Goal",
+          "x": 1580,
+          "y": 500,
+          "customProperties": {
+            "Description": "BPMN: Receipt received · FR14, FR20"
+          }
+        },
+        {
+          "id": "c_sg2",
+          "text": "Seamless checkout",
+          "type": "istar.Quality",
+          "x": 2780,
+          "y": 500,
+          "customProperties": {
+            "Description": "SG2 · FR3, FR15 to FR17"
+          }
+        },
+        {
+          "id": "c_sg4",
+          "text": "Secure payment and personal data",
+          "type": "istar.Quality",
+          "x": 2080,
+          "y": 500,
+          "customProperties": {
+            "Description": "SG4 · NFR2, NFR3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mk",
+      "text": "Marketplace",
+      "type": "istar.Actor",
+      "x": 290,
+      "y": 730,
+      "customProperties": {
+        "Description": "SH6 network owner and its platform. Roles in the RACI (Order, Inventory, Finance services) not drawn separately"
+      },
+      "nodes": [
+        {
+          "id": "m_g8",
+          "text": "Offer one checkout for multi-vendor orders",
+          "type": "istar.Goal",
+          "x": 380,
+          "y": 800,
+          "customProperties": {
+            "Description": "G8 · FR1, FR9 · Functionality 1"
+          }
+        },
+        {
+          "id": "m_basket",
+          "text": "Basket accepted",
+          "type": "istar.Goal",
+          "x": 520,
+          "y": 1080,
+          "customProperties": {
+            "Description": "FR2, FR3"
+          }
+        },
+        {
+          "id": "m_deliv",
+          "text": "Delivery or collection arrangements known",
+          "type": "istar.Goal",
+          "x": 760,
+          "y": 1080,
+          "customProperties": {
+            "Description": "FR5 to FR7"
+          }
+        },
+        {
+          "id": "m_split",
+          "text": "Order split by producer",
+          "type": "istar.Goal",
+          "x": 1000,
+          "y": 1080,
+          "customProperties": {
+            "Description": "FR9"
+          }
+        },
+        {
+          "id": "m_place",
+          "text": "Customers place orders",
+          "type": "istar.Goal",
+          "x": 1220,
+          "y": 1080,
+          "customProperties": {
+            "Description": "SR only · revenue depends on it"
+          }
+        },
+        {
+          "id": "m_send",
+          "text": "Send payment request to gateway",
+          "type": "istar.Task",
+          "x": 2300,
+          "y": 800,
+          "customProperties": {
+            "Description": "BPMN: Send payment request to gateway · Camunda: Sandbox Payment API Client · FR12, FR13"
+          }
+        },
+        {
+          "id": "m_conf",
+          "text": "Order confirmed",
+          "type": "istar.Goal",
+          "x": 1830,
+          "y": 800,
+          "customProperties": {
+            "Description": "FR14 · Functionality 2"
+          }
+        },
+        {
+          "id": "m_seam",
+          "text": "Seamless checkout",
+          "type": "istar.Quality",
+          "x": 2780,
+          "y": 1070,
+          "customProperties": {
+            "Description": "Receives D5 · SG2"
+          }
+        },
+        {
+          "id": "m_secure",
+          "text": "Secure payment and personal data",
+          "type": "istar.Quality",
+          "x": 2080,
+          "y": 800,
+          "customProperties": {
+            "Description": "Receives D6 · SG4, NFR2, NFR3"
+          }
+        },
+        {
+          "id": "m_run",
+          "text": "Run multi-vendor checkout",
+          "type": "istar.Task",
+          "x": 380,
+          "y": 940,
+          "customProperties": {
+            "Description": "FR1 to FR9"
+          }
+        },
+        {
+          "id": "m_splitT",
+          "text": "Split order into producer elements",
+          "type": "istar.Task",
+          "x": 1090,
+          "y": 1220,
+          "customProperties": {
+            "Description": "Camunda: Order Segregation Engine · FR9"
+          }
+        },
+        {
+          "id": "m_g7",
+          "text": "Calculate the 5% commission automatically",
+          "type": "istar.Goal",
+          "x": 1900,
+          "y": 1080,
+          "customProperties": {
+            "Description": "G7 · FR10, FR11"
+          }
+        },
+        {
+          "id": "m_ref",
+          "text": "Check order reference (ignore duplicates)",
+          "type": "istar.Task",
+          "x": 2100,
+          "y": 1080,
+          "customProperties": {
+            "Description": "BPMN: Check order reference, Already processed?, Return previous result · FR13, NFR6"
+          }
+        },
+        {
+          "id": "m_take",
+          "text": "Take payment for the order",
+          "type": "istar.Task",
+          "x": 1830,
+          "y": 940,
+          "customProperties": {
+            "Description": "BPMN Payment pool"
+          }
+        },
+        {
+          "id": "m_mark",
+          "text": "Mark order CONFIRMED and send receipt",
+          "type": "istar.Task",
+          "x": 1580,
+          "y": 800,
+          "customProperties": {
+            "Description": "BPMN: Mark order CONFIRMED, Send receipt to Customer · FR14, FR20"
+          }
+        },
+        {
+          "id": "m_result",
+          "text": "Act on payment result",
+          "type": "istar.Task",
+          "x": 2300,
+          "y": 940,
+          "customProperties": {
+            "Description": "BPMN: Payment result gateway (Approved / Declined / Unavailable) · FR14, FR15"
+          }
+        },
+        {
+          "id": "m_sg9",
+          "text": "Viable business",
+          "type": "istar.Quality",
+          "x": 1300,
+          "y": 1250,
+          "customProperties": {
+            "Description": "SG9 · FR11"
+          }
+        },
+        {
+          "id": "m_calc",
+          "text": "Calculate subtotal, commission and producer dues",
+          "type": "istar.Task",
+          "x": 1900,
+          "y": 1220,
+          "customProperties": {
+            "Description": "BPMN: Calculate subtotal, commission and producer dues · Camunda: Commission Calculation Engine · FR10, FR11, NFR7"
+          }
+        },
+        {
+          "id": "m_sg12",
+          "text": "Traceable records",
+          "type": "istar.Quality",
+          "x": 2060,
+          "y": 1400,
+          "customProperties": {
+            "Description": "SG12 · FR13, NFR4"
+          }
+        },
+        {
+          "id": "m_sg11",
+          "text": "Regulatory compliance",
+          "type": "istar.Quality",
+          "x": 1300,
+          "y": 1400,
+          "customProperties": {
+            "Description": "SG11 · NFR3"
+          }
+        },
+        {
+          "id": "m_sg10",
+          "text": "Revenue protected",
+          "type": "istar.Quality",
+          "x": 2440,
+          "y": 1400,
+          "customProperties": {
+            "Description": "SG10 · FR15 to FR17, NFR6"
+          }
+        },
+        {
+          "id": "m_decl",
+          "text": "Retry declined payment up to 3 times",
+          "type": "istar.Task",
+          "x": 2600,
+          "y": 1200,
+          "customProperties": {
+            "Description": "BPMN: Increase attempts, Inform Customer to Retry, PAYMENT FAILED keeps basket · FR15"
+          }
+        },
+        {
+          "id": "m_stock",
+          "text": "Verify stock for each item",
+          "type": "istar.Task",
+          "x": 610,
+          "y": 1220,
+          "customProperties": {
+            "Description": "Camunda: Stock Verification Service · FR2"
+          }
+        },
+        {
+          "id": "m_fopt",
+          "text": "Read producer fulfilment options",
+          "type": "istar.Task",
+          "x": 850,
+          "y": 1220,
+          "customProperties": {
+            "Description": "Camunda: Fulfilment Options Service · FR5, FR6"
+          }
+        },
+        {
+          "id": "m_settle",
+          "text": "Record settlement amounts per order reference",
+          "type": "istar.Task",
+          "x": 1500,
+          "y": 1080,
+          "customProperties": {
+            "Description": "BPMN Settlement lane: Record settlement amounts · NFR4, US15"
+          }
+        },
+        {
+          "id": "m_notify",
+          "text": "Notify producers of their order element",
+          "type": "istar.Task",
+          "x": 1700,
+          "y": 1080,
+          "customProperties": {
+            "Description": "BPMN Settlement lane: Notify producers · Camunda: Producer Notification Dispatcher · FR19, NFR1 · nothing here enforces the 48 h notice (D18 unmet)"
+          }
+        },
+        {
+          "id": "m_deduct",
+          "text": "Deduct stock after payment approval",
+          "type": "istar.Task",
+          "x": 2300,
+          "y": 1080,
+          "customProperties": {
+            "Description": "BPMN: Deduct stock, Stock reduced?, Void Payment, Inform Customer item unavailable · Camunda: Inventory Deduction Service · FR18 · voids the payment and informs the customer if stock is gone"
+          }
+        },
+        {
+          "id": "m_audit",
+          "text": "Transparent audit trail",
+          "type": "istar.Quality",
+          "x": 1480,
+          "y": 1400,
+          "customProperties": {
+            "Description": "Receives D16 · SG8, NFR4"
+          }
+        },
+        {
+          "id": "m_effort",
+          "text": "Little technical effort for producers",
+          "type": "istar.Quality",
+          "x": 1880,
+          "y": 1400,
+          "customProperties": {
+            "Description": "Receives D17 · SG7"
+          }
+        },
+        {
+          "id": "m_outage",
+          "text": "Retry outage, then hold order as PAYMENT_PENDING",
+          "type": "istar.Task",
+          "x": 2800,
+          "y": 1250,
+          "customProperties": {
+            "Description": "BPMN: Increase outage retries, Wait 30 seconds, set Payment Pending, 24-hour hold expires, Set Canceled · 3 retries at 30 s, 24 h hold · FR16, FR17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ps",
+      "text": "Payment Service",
+      "type": "istar.Actor",
+      "x": 3200,
+      "y": 950,
+      "customProperties": {
+        "Description": "SH7 sandbox payment provider · BPMN pool Payment Service (gateway)"
+      },
+      "nodes": []
+    },
+    {
+      "id": "pr",
+      "text": "Producer",
+      "type": "istar.Actor",
+      "x": 200,
+      "y": 1690,
+      "customProperties": {
+        "Description": "SH4, SH5 · BPMN pools Producers and Logistics/Collection"
+      },
+      "nodes": [
+        {
+          "id": "p_g6",
+          "text": "Be notified with at least 48 hours' notice",
+          "type": "istar.Goal",
+          "x": 1620,
+          "y": 1760,
+          "customProperties": {
+            "Description": "G6 · FR19 · not enforced at checkout yet"
+          }
+        },
+        {
+          "id": "p_stock",
+          "text": "Keep stock levels up to date",
+          "type": "istar.Task",
+          "x": 610,
+          "y": 1760,
+          "customProperties": {
+            "Description": "FR2"
+          }
+        },
+        {
+          "id": "p_opts",
+          "text": "Set delivery or collection options in profile",
+          "type": "istar.Task",
+          "x": 850,
+          "y": 1760,
+          "customProperties": {
+            "Description": "FR5, FR6"
+          }
+        },
+        {
+          "id": "p_g5",
+          "text": "Receive orders without manual customer communication",
+          "type": "istar.Goal",
+          "x": 1820,
+          "y": 1760,
+          "customProperties": {
+            "Description": "G5 · FR19"
+          }
+        },
+        {
+          "id": "p_sg8",
+          "text": "Transparent audit trail",
+          "type": "istar.Quality",
+          "x": 1420,
+          "y": 1760,
+          "customProperties": {
+            "Description": "SG8 · NFR4"
+          }
+        },
+        {
+          "id": "p_income",
+          "text": "Income from customer orders",
+          "type": "istar.Goal",
+          "x": 300,
+          "y": 1760,
+          "customProperties": {
+            "Description": "SR only"
+          }
+        },
+        {
+          "id": "p_sell",
+          "text": "Sell produce through the marketplace",
+          "type": "istar.Task",
+          "x": 850,
+          "y": 1920,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "p_sg7",
+          "text": "Little technical effort",
+          "type": "istar.Quality",
+          "x": 420,
+          "y": 2060,
+          "customProperties": {
+            "Description": "SG7 · FR19"
+          }
+        },
+        {
+          "id": "p_root",
+          "text": "Produce sold through the network",
+          "type": "istar.Goal",
+          "x": 850,
+          "y": 2060,
+          "customProperties": {
+            "Description": "SR only"
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "D1",
+      "text": "D1: Basket accepted (stock confirmed)",
+      "type": "istar.Goal",
+      "x": 560,
+      "y": 640,
+      "customProperties": {
+        "Description": "FR2, FR3"
+      },
+      "source": "c_amend",
+      "target": "m_stock"
+    },
+    {
+      "id": "D2",
+      "text": "D2: Delivery or collection arrangements known",
+      "type": "istar.Goal",
+      "x": 800,
+      "y": 640,
+      "customProperties": {
+        "Description": "FR5 to FR7"
+      },
+      "source": "c_choose",
+      "target": "m_fopt"
+    },
+    {
+      "id": "D3",
+      "text": "D3: Order split by producer",
+      "type": "istar.Goal",
+      "x": 1040,
+      "y": 640,
+      "customProperties": {
+        "Description": "FR9 · from SH3"
+      },
+      "source": "c_split",
+      "target": "m_splitT"
+    },
+    {
+      "id": "D9",
+      "text": "D9: Order placed",
+      "type": "istar.Goal",
+      "x": 1240,
+      "y": 650,
+      "customProperties": {
+        "Description": "Revenue and commission · FR8"
+      },
+      "source": "m_place",
+      "target": "c_review"
+    },
+    {
+      "id": "D10",
+      "text": "D10: Payment details",
+      "type": "istar.Resource",
+      "x": 2300,
+      "y": 650,
+      "customProperties": {
+        "Description": "FR12"
+      },
+      "source": "m_send",
+      "target": "c_enter"
+    },
+    {
+      "id": "D4",
+      "text": "D4: Order confirmed",
+      "type": "istar.Goal",
+      "x": 1580,
+      "y": 650,
+      "customProperties": {
+        "Description": "FR14"
+      },
+      "source": "c_conf",
+      "target": "m_mark"
+    },
+    {
+      "id": "D5",
+      "text": "D5: Seamless checkout",
+      "type": "istar.Quality",
+      "x": 2780,
+      "y": 650,
+      "customProperties": {
+        "Description": "In tension with retry waits and the pending hold"
+      },
+      "source": "c_sg2",
+      "target": "m_seam"
+    },
+    {
+      "id": "D6",
+      "text": "D6: Secure payment and personal data",
+      "type": "istar.Quality",
+      "x": 2080,
+      "y": 650,
+      "customProperties": {
+        "Description": "NFR2, NFR3"
+      },
+      "source": "c_sg4",
+      "target": "m_secure"
+    },
+    {
+      "id": "D11",
+      "text": "D11: Current stock levels",
+      "type": "istar.Resource",
+      "x": 610,
+      "y": 1600,
+      "customProperties": {
+        "Description": "FR2"
+      },
+      "source": "m_stock",
+      "target": "p_stock"
+    },
+    {
+      "id": "D12",
+      "text": "D12: Delivery or collection options",
+      "type": "istar.Resource",
+      "x": 850,
+      "y": 1600,
+      "customProperties": {
+        "Description": "FR5, FR6"
+      },
+      "source": "m_fopt",
+      "target": "p_opts"
+    },
+    {
+      "id": "D18",
+      "text": "D18: Order notice of at least 48 hours",
+      "type": "istar.Goal",
+      "x": 1620,
+      "y": 1600,
+      "customProperties": {
+        "Description": "G6 · not enforced at checkout: unmet in this SR"
+      },
+      "source": "p_g6",
+      "target": "m_notify"
+    },
+    {
+      "id": "D15",
+      "text": "D15: Notified of their own orders",
+      "type": "istar.Goal",
+      "x": 1820,
+      "y": 1600,
+      "customProperties": {
+        "Description": "FR19"
+      },
+      "source": "p_g5",
+      "target": "m_notify"
+    },
+    {
+      "id": "D16",
+      "text": "D16: Transparent audit trail",
+      "type": "istar.Quality",
+      "x": 1440,
+      "y": 1600,
+      "customProperties": {
+        "Description": "NFR4"
+      },
+      "source": "p_sg8",
+      "target": "m_audit"
+    },
+    {
+      "id": "D17",
+      "text": "D17: Little technical effort",
+      "type": "istar.Quality",
+      "x": 1220,
+      "y": 1600,
+      "customProperties": {
+        "Description": "SG7"
+      },
+      "source": "p_stock",
+      "target": "m_effort"
+    },
+    {
+      "id": "D13",
+      "text": "D13: Payment authorised",
+      "type": "istar.Goal",
+      "x": 2980,
+      "y": 870,
+      "customProperties": {
+        "Description": "FR14 to FR17"
+      },
+      "source": "m_send",
+      "target": "ps"
+    },
+    {
+      "id": "D14",
+      "text": "D14: Payment request with order reference",
+      "type": "istar.Resource",
+      "x": 2980,
+      "y": 780,
+      "customProperties": {
+        "Description": "FR13"
+      },
+      "source": "ps",
+      "target": "m_send"
+    },
+    {
+      "id": "D21",
+      "text": "D21: Payment result (approved or declined)",
+      "type": "istar.Resource",
+      "x": 2980,
+      "y": 960,
+      "customProperties": {
+        "Description": "FR14, FR15"
+      },
+      "source": "m_result",
+      "target": "ps"
+    },
+    {
+      "id": "D20",
+      "text": "D20: Payment service available",
+      "type": "istar.Quality",
+      "x": 2980,
+      "y": 1250,
+      "customProperties": {
+        "Description": "FR16, FR17, NFR6"
+      },
+      "source": "m_outage",
+      "target": "ps"
+    },
+    {
+      "id": "D8",
+      "text": "D8: Reliable, consistent supply",
+      "type": "istar.Quality",
+      "x": 40,
+      "y": 1880,
+      "customProperties": {
+        "Description": "From SH2"
+      },
+      "source": "c_sg5",
+      "target": "p_sell"
+    },
+    {
+      "id": "D19",
+      "text": "D19: Orders",
+      "type": "istar.Resource",
+      "x": 180,
+      "y": 640,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "p_income",
+      "target": "c_review"
+    }
+  ],
+  "links": [
+    {
+      "id": "cdec6d20-3465-5866-9346-8185686ca48b",
+      "type": "istar.AndRefinementLink",
+      "source": "c_g1",
+      "target": "c_root"
+    },
+    {
+      "id": "b3ef4ae5-62b9-5178-ba5e-83f5c60523d1",
+      "type": "istar.AndRefinementLink",
+      "source": "c_g2",
+      "target": "c_root"
+    },
+    {
+      "id": "59369021-fc13-556c-929b-a5474887b81c",
+      "type": "istar.AndRefinementLink",
+      "source": "c_g3",
+      "target": "c_root"
+    },
+    {
+      "id": "d274929a-abb4-5e1f-a8ea-ffeb5bb0abac",
+      "type": "istar.AndRefinementLink",
+      "source": "c_split",
+      "target": "c_root"
+    },
+    {
+      "id": "fcf17530-c433-560f-af9a-9dacc884ac5c",
+      "type": "istar.AndRefinementLink",
+      "source": "c_review",
+      "target": "c_root"
+    },
+    {
+      "id": "7303bde7-1016-5b19-8bda-a85c401e9d20",
+      "type": "istar.AndRefinementLink",
+      "source": "c_g4",
+      "target": "c_root"
+    },
+    {
+      "id": "fb6c250a-8cdc-5c2a-afc6-ec7b35ad5bec",
+      "type": "istar.OrRefinementLink",
+      "source": "c_add",
+      "target": "c_g1"
+    },
+    {
+      "id": "d1ad372f-a13c-5154-954b-78cda92099a7",
+      "type": "istar.OrRefinementLink",
+      "source": "c_amend",
+      "target": "c_g2"
+    },
+    {
+      "id": "5d30d8f8-023b-598c-ba22-53ac248079ee",
+      "type": "istar.OrRefinementLink",
+      "source": "c_choose",
+      "target": "c_g3"
+    },
+    {
+      "id": "79d8237e-0101-5fee-ad62-8b9425772c11",
+      "type": "istar.OrRefinementLink",
+      "source": "c_pay",
+      "target": "c_g4"
+    },
+    {
+      "id": "6b00c018-3d30-5ac1-8033-7aa08231fae3",
+      "type": "istar.OrRefinementLink",
+      "source": "c_reenter",
+      "target": "c_g4"
+    },
+    {
+      "id": "be94d611-fa2d-5faf-a2df-9c03150d87cc",
+      "type": "istar.AndRefinementLink",
+      "source": "c_enter",
+      "target": "c_pay"
+    },
+    {
+      "id": "aa6fc421-1db6-5077-9add-a69d51b16323",
+      "type": "istar.AndRefinementLink",
+      "source": "c_conf",
+      "target": "c_pay"
+    },
+    {
+      "id": "be32d390-75af-5556-91ba-404f6432e3cc",
+      "type": "istar.ContributionLink",
+      "source": "c_root",
+      "target": "c_sg1",
+      "label": "help"
+    },
+    {
+      "id": "35b55814-e0f7-576a-8789-2045661db345",
+      "type": "istar.ContributionLink",
+      "source": "c_review",
+      "target": "c_sg3",
+      "label": "help"
+    },
+    {
+      "id": "faebd243-1eb9-5f34-aa51-4962b351eee1",
+      "type": "istar.ContributionLink",
+      "source": "c_split",
+      "target": "c_sg6",
+      "label": "help"
+    },
+    {
+      "id": "b7bd6935-57cd-58df-9258-d2972b33ba0b",
+      "type": "istar.ContributionLink",
+      "source": "c_reenter",
+      "target": "c_sg1",
+      "label": "hurt"
+    },
+    {
+      "id": "5900265e-79d7-5f00-ab7e-35b4c58c14e3",
+      "type": "istar.OrRefinementLink",
+      "source": "m_run",
+      "target": "m_g8"
+    },
+    {
+      "id": "816761e4-7f0b-582b-b726-2f7f5507d3d2",
+      "type": "istar.AndRefinementLink",
+      "source": "m_basket",
+      "target": "m_run"
+    },
+    {
+      "id": "5e7a5e88-cf20-5d49-9c14-f9f2f82ed7ed",
+      "type": "istar.AndRefinementLink",
+      "source": "m_deliv",
+      "target": "m_run"
+    },
+    {
+      "id": "f7b367d3-0a68-5f70-abfe-566a1675d400",
+      "type": "istar.AndRefinementLink",
+      "source": "m_split",
+      "target": "m_run"
+    },
+    {
+      "id": "0757ec2e-26d8-58d0-afde-13b37a994856",
+      "type": "istar.AndRefinementLink",
+      "source": "m_place",
+      "target": "m_run"
+    },
+    {
+      "id": "7c4437b5-4589-5445-99be-d87ef691d455",
+      "type": "istar.OrRefinementLink",
+      "source": "m_stock",
+      "target": "m_basket"
+    },
+    {
+      "id": "fc464be6-b880-5472-8d75-736053747e92",
+      "type": "istar.OrRefinementLink",
+      "source": "m_fopt",
+      "target": "m_deliv"
+    },
+    {
+      "id": "90b3a5dd-e9b3-5e06-961c-0a8379518efb",
+      "type": "istar.OrRefinementLink",
+      "source": "m_splitT",
+      "target": "m_split"
+    },
+    {
+      "id": "02efa4ad-dd3d-580d-a0b2-dfc7d17587b4",
+      "type": "istar.ContributionLink",
+      "source": "m_place",
+      "target": "m_sg9",
+      "label": "help"
+    },
+    {
+      "id": "44cef073-d0bb-51e0-9c9b-c1e787cead4a",
+      "type": "istar.OrRefinementLink",
+      "source": "m_take",
+      "target": "m_conf"
+    },
+    {
+      "id": "0878ffa6-80b4-5399-9015-97560f178669",
+      "type": "istar.OrRefinementLink",
+      "source": "m_calc",
+      "target": "m_g7"
+    },
+    {
+      "id": "06739e3a-5f72-589e-a5b0-9e2e108a7455",
+      "type": "istar.AndRefinementLink",
+      "source": "m_ref",
+      "target": "m_take"
+    },
+    {
+      "id": "044aadd9-8498-5e42-8211-eef9250ceaa3",
+      "type": "istar.AndRefinementLink",
+      "source": "m_g7",
+      "target": "m_take"
+    },
+    {
+      "id": "ccf1a6ae-206b-57a6-b1c5-6ef35c3badae",
+      "type": "istar.AndRefinementLink",
+      "source": "m_send",
+      "target": "m_take"
+    },
+    {
+      "id": "8e62db13-23ed-550b-9a4e-9a2ad836f993",
+      "type": "istar.AndRefinementLink",
+      "source": "m_result",
+      "target": "m_take"
+    },
+    {
+      "id": "4c7dba3a-bd20-5329-b64a-e89f26ad038a",
+      "type": "istar.AndRefinementLink",
+      "source": "m_deduct",
+      "target": "m_take"
+    },
+    {
+      "id": "90153e5e-0108-5dc2-a89d-418c28c7554b",
+      "type": "istar.AndRefinementLink",
+      "source": "m_mark",
+      "target": "m_take"
+    },
+    {
+      "id": "4604a31e-ad42-5e63-a3d6-5be523505f51",
+      "type": "istar.AndRefinementLink",
+      "source": "m_notify",
+      "target": "m_take"
+    },
+    {
+      "id": "8cf5edd6-a8e9-566f-96af-f650e9a6a22a",
+      "type": "istar.AndRefinementLink",
+      "source": "m_settle",
+      "target": "m_take"
+    },
+    {
+      "id": "0e7067ea-cf5e-5836-bd65-30e1e140f399",
+      "type": "istar.ContributionLink",
+      "source": "m_decl",
+      "target": "m_sg10",
+      "label": "help"
+    },
+    {
+      "id": "daa3e1a1-1ff3-5b71-9c98-12e27584be41",
+      "type": "istar.ContributionLink",
+      "source": "m_decl",
+      "target": "m_seam",
+      "label": "hurt"
+    },
+    {
+      "id": "7a69f25a-7e49-5b3d-a087-9224fadc8c9e",
+      "type": "istar.ContributionLink",
+      "source": "m_outage",
+      "target": "m_sg10",
+      "label": "help"
+    },
+    {
+      "id": "2275851c-90c3-5c08-b872-1aab067969d4",
+      "type": "istar.ContributionLink",
+      "source": "m_outage",
+      "target": "m_seam",
+      "label": "hurt"
+    },
+    {
+      "id": "a50069db-3283-5956-b895-0efb04a0b746",
+      "type": "istar.ContributionLink",
+      "source": "m_ref",
+      "target": "m_sg10",
+      "label": "help"
+    },
+    {
+      "id": "4a5f2d4a-cbfd-59f0-98dd-f6dc3ed1e38a",
+      "type": "istar.ContributionLink",
+      "source": "m_ref",
+      "target": "m_sg12",
+      "label": "help"
+    },
+    {
+      "id": "bd800593-4742-52cd-9f30-7e77df9fa66a",
+      "type": "istar.ContributionLink",
+      "source": "m_calc",
+      "target": "m_sg9",
+      "label": "help"
+    },
+    {
+      "id": "4d9f2e82-0f43-5a51-9a94-9ca3bdfb84aa",
+      "type": "istar.ContributionLink",
+      "source": "m_deduct",
+      "target": "m_sg10",
+      "label": "hurt"
+    },
+    {
+      "id": "dc210550-dda8-59c7-9ef0-c531b0e4b0cb",
+      "type": "istar.ContributionLink",
+      "source": "m_settle",
+      "target": "m_audit",
+      "label": "make"
+    },
+    {
+      "id": "7f7f8f4c-b247-53f4-b3a4-93f7c2ee67ff",
+      "type": "istar.ContributionLink",
+      "source": "m_settle",
+      "target": "m_sg12",
+      "label": "help"
+    },
+    {
+      "id": "63559084-30cb-5c56-8913-671bd6416d71",
+      "type": "istar.ContributionLink",
+      "source": "m_settle",
+      "target": "m_sg11",
+      "label": "hurt"
+    },
+    {
+      "id": "6fa73713-ea1e-52eb-8cb2-b60e4ed5ce0d",
+      "type": "istar.ContributionLink",
+      "source": "m_notify",
+      "target": "m_effort",
+      "label": "help"
+    },
+    {
+      "id": "91ba442b-baa0-52b4-8456-a032477b8a44",
+      "type": "istar.ContributionLink",
+      "source": "m_send",
+      "target": "m_secure",
+      "label": "help"
+    },
+    {
+      "id": "2484d45e-34eb-5360-b829-57e3b93f57b9",
+      "type": "istar.OrRefinementLink",
+      "source": "p_sell",
+      "target": "p_root"
+    },
+    {
+      "id": "47f9bc66-2d98-53bc-8c7b-fd391ef39e7d",
+      "type": "istar.AndRefinementLink",
+      "source": "p_income",
+      "target": "p_sell"
+    },
+    {
+      "id": "d6074b17-a332-573f-9f2d-9c722a25de57",
+      "type": "istar.AndRefinementLink",
+      "source": "p_g6",
+      "target": "p_sell"
+    },
+    {
+      "id": "03ec865b-ccdb-5545-9418-3cb0ccab1e92",
+      "type": "istar.AndRefinementLink",
+      "source": "p_stock",
+      "target": "p_sell"
+    },
+    {
+      "id": "8b5bdf6b-7594-5234-a494-030a568bbcf1",
+      "type": "istar.AndRefinementLink",
+      "source": "p_opts",
+      "target": "p_sell"
+    },
+    {
+      "id": "44680d2c-2db4-53ac-b44b-b7f8ab9924f8",
+      "type": "istar.AndRefinementLink",
+      "source": "p_g5",
+      "target": "p_sell"
+    },
+    {
+      "id": "bef08d0e-93dd-53ab-a8e2-33768237de06",
+      "type": "istar.ContributionLink",
+      "source": "p_stock",
+      "target": "p_sg7",
+      "label": "hurt"
+    },
+    {
+      "id": "fdbbae1b-078b-5c3a-b83c-4763d0a32d08",
+      "type": "istar.DependencyLink",
+      "source": "c_amend",
+      "target": "D1"
+    },
+    {
+      "id": "950924af-886d-5850-99ae-e7df636c5652",
+      "type": "istar.DependencyLink",
+      "source": "D1",
+      "target": "m_stock"
+    },
+    {
+      "id": "d088455f-d037-5845-9924-6db0930fe1c5",
+      "type": "istar.DependencyLink",
+      "source": "c_choose",
+      "target": "D2"
+    },
+    {
+      "id": "aac271d1-47ec-5bb5-9643-930996fb3abb",
+      "type": "istar.DependencyLink",
+      "source": "D2",
+      "target": "m_fopt"
+    },
+    {
+      "id": "7ef23b9c-54bb-536f-be82-6e9df00f8fee",
+      "type": "istar.DependencyLink",
+      "source": "c_split",
+      "target": "D3"
+    },
+    {
+      "id": "e7b72261-af9a-59b3-9152-be7a4efab118",
+      "type": "istar.DependencyLink",
+      "source": "D3",
+      "target": "m_splitT"
+    },
+    {
+      "id": "c54f36b6-3585-5272-a08f-3a892c56212d",
+      "type": "istar.DependencyLink",
+      "source": "c_conf",
+      "target": "D4"
+    },
+    {
+      "id": "a1d3e443-d191-5fa6-b930-22a6cce2c8e5",
+      "type": "istar.DependencyLink",
+      "source": "D4",
+      "target": "m_mark"
+    },
+    {
+      "id": "472ec86b-b09f-5f49-9f4c-ab232f5b0492",
+      "type": "istar.DependencyLink",
+      "source": "c_sg2",
+      "target": "D5"
+    },
+    {
+      "id": "418f6928-1157-5771-9dda-b05927ff9c7c",
+      "type": "istar.DependencyLink",
+      "source": "D5",
+      "target": "m_seam"
+    },
+    {
+      "id": "05f782bb-b436-5de3-9864-95cbaf0f73be",
+      "type": "istar.DependencyLink",
+      "source": "c_sg4",
+      "target": "D6"
+    },
+    {
+      "id": "8ed11f74-f308-5b7e-8cf3-653c581c42e3",
+      "type": "istar.DependencyLink",
+      "source": "D6",
+      "target": "m_secure"
+    },
+    {
+      "id": "61df49e4-311c-5703-80df-67a3f3a2bee2",
+      "type": "istar.DependencyLink",
+      "source": "m_place",
+      "target": "D9"
+    },
+    {
+      "id": "34597a0a-1fbf-527f-8aca-c2e4f4e2f3c2",
+      "type": "istar.DependencyLink",
+      "source": "D9",
+      "target": "c_review"
+    },
+    {
+      "id": "0c0a6eea-2126-5936-9348-996c1dfa15ef",
+      "type": "istar.DependencyLink",
+      "source": "m_send",
+      "target": "D10"
+    },
+    {
+      "id": "49e6e155-2b17-5f56-93ee-65ddcda38905",
+      "type": "istar.DependencyLink",
+      "source": "D10",
+      "target": "c_enter"
+    },
+    {
+      "id": "9a04b73d-4d58-5225-84e8-32a839f95f46",
+      "type": "istar.DependencyLink",
+      "source": "c_sg5",
+      "target": "D8"
+    },
+    {
+      "id": "bccf41f0-4c31-5207-90e9-861f39398e42",
+      "type": "istar.DependencyLink",
+      "source": "D8",
+      "target": "p_sell"
+    },
+    {
+      "id": "785fd5ed-322b-5f73-85b1-28ae41d1d095",
+      "type": "istar.DependencyLink",
+      "source": "p_income",
+      "target": "D19"
+    },
+    {
+      "id": "6cd8faef-a649-5fda-8834-5f02283cb3c3",
+      "type": "istar.DependencyLink",
+      "source": "D19",
+      "target": "c_review"
+    },
+    {
+      "id": "7fa84e45-8f99-5d7c-b6e9-ed1ea0603585",
+      "type": "istar.DependencyLink",
+      "source": "m_stock",
+      "target": "D11"
+    },
+    {
+      "id": "c88d3211-4e33-59c5-9390-a720ef892303",
+      "type": "istar.DependencyLink",
+      "source": "D11",
+      "target": "p_stock"
+    },
+    {
+      "id": "c73cd39c-bfed-5f45-9b0a-a07075931a67",
+      "type": "istar.DependencyLink",
+      "source": "m_fopt",
+      "target": "D12"
+    },
+    {
+      "id": "0cb0a31e-e9a1-5d79-8a1b-ccbb4d92f0fa",
+      "type": "istar.DependencyLink",
+      "source": "D12",
+      "target": "p_opts"
+    },
+    {
+      "id": "c574c723-cb09-5517-b77a-dd5e03c0ba9d",
+      "type": "istar.DependencyLink",
+      "source": "p_g5",
+      "target": "D15"
+    },
+    {
+      "id": "0f96c604-dff6-5934-9e59-f1320c253790",
+      "type": "istar.DependencyLink",
+      "source": "D15",
+      "target": "m_notify"
+    },
+    {
+      "id": "4b70dc47-a7d6-5859-88ea-1d2fbb249bd9",
+      "type": "istar.DependencyLink",
+      "source": "p_sg8",
+      "target": "D16"
+    },
+    {
+      "id": "89f48602-b19a-5b0d-b277-081d151e0e8d",
+      "type": "istar.DependencyLink",
+      "source": "D16",
+      "target": "m_audit"
+    },
+    {
+      "id": "1156b25b-9e78-596c-b9ba-800201d8beb8",
+      "type": "istar.DependencyLink",
+      "source": "p_stock",
+      "target": "D17"
+    },
+    {
+      "id": "9c0e6b65-1a63-5e87-bb87-c69400439413",
+      "type": "istar.DependencyLink",
+      "source": "D17",
+      "target": "m_effort"
+    },
+    {
+      "id": "c644f2cb-66fe-5725-9577-f44c970363c6",
+      "type": "istar.DependencyLink",
+      "source": "p_g6",
+      "target": "D18"
+    },
+    {
+      "id": "93f6c97d-cad7-574b-921b-da3c5637e32a",
+      "type": "istar.DependencyLink",
+      "source": "D18",
+      "target": "m_notify"
+    },
+    {
+      "id": "f281900a-8fbd-5c32-80c0-81620894ff11",
+      "type": "istar.DependencyLink",
+      "source": "m_send",
+      "target": "D13"
+    },
+    {
+      "id": "11e8a4c2-b9c4-56cd-acfb-0414d310f8ab",
+      "type": "istar.DependencyLink",
+      "source": "D13",
+      "target": "ps"
+    },
+    {
+      "id": "e9760c75-851b-5ce4-8c9f-7e41516ebc89",
+      "type": "istar.DependencyLink",
+      "source": "ps",
+      "target": "D14"
+    },
+    {
+      "id": "59aee12e-7d10-5e3f-9c6f-39c6baf70bc0",
+      "type": "istar.DependencyLink",
+      "source": "D14",
+      "target": "m_send"
+    },
+    {
+      "id": "34549b5e-dded-57f4-b3f0-886b9c088786",
+      "type": "istar.DependencyLink",
+      "source": "m_result",
+      "target": "D21"
+    },
+    {
+      "id": "fa557f2d-fc12-5fd1-81fd-20307fa11b6a",
+      "type": "istar.DependencyLink",
+      "source": "D21",
+      "target": "ps"
+    },
+    {
+      "id": "60c031d1-b833-5e1d-b04b-5fe4d93a1758",
+      "type": "istar.DependencyLink",
+      "source": "m_outage",
+      "target": "D20"
+    },
+    {
+      "id": "01eebe5b-d343-56cf-ad33-eaf7d1b70122",
+      "type": "istar.DependencyLink",
+      "source": "D20",
+      "target": "ps"
+    }
+  ],
+  "display": {
+    "c_root": {
+      "width": 140,
+      "height": 60
+    },
+    "c_sg1": {
+      "width": 140,
+      "height": 70
+    },
+    "c_sg3": {
+      "width": 140,
+      "height": 70
+    },
+    "c_sg6": {
+      "width": 140,
+      "height": 70
+    },
+    "c_g1": {
+      "width": 140,
+      "height": 60
+    },
+    "c_amend": {
+      "width": 140,
+      "height": 60
+    },
+    "c_choose": {
+      "width": 140,
+      "height": 60
+    },
+    "c_g4": {
+      "width": 140,
+      "height": 60
+    },
+    "c_add": {
+      "width": 140,
+      "height": 60
+    },
+    "c_pay": {
+      "width": 140,
+      "height": 60
+    },
+    "c_sg5": {
+      "width": 140,
+      "height": 70
+    },
+    "c_g2": {
+      "width": 140,
+      "height": 60
+    },
+    "c_g3": {
+      "width": 140,
+      "height": 60
+    },
+    "c_split": {
+      "width": 140,
+      "height": 60
+    },
+    "c_review": {
+      "width": 140,
+      "height": 60
+    },
+    "c_reenter": {
+      "width": 140,
+      "height": 60
+    },
+    "c_enter": {
+      "width": 140,
+      "height": 60
+    },
+    "c_conf": {
+      "width": 140,
+      "height": 60
+    },
+    "c_sg2": {
+      "width": 140,
+      "height": 70
+    },
+    "c_sg4": {
+      "width": 140,
+      "height": 70
+    },
+    "m_g8": {
+      "width": 140,
+      "height": 60
+    },
+    "m_basket": {
+      "width": 140,
+      "height": 60
+    },
+    "m_deliv": {
+      "width": 140,
+      "height": 60
+    },
+    "m_split": {
+      "width": 140,
+      "height": 60
+    },
+    "m_place": {
+      "width": 140,
+      "height": 60
+    },
+    "m_send": {
+      "width": 140,
+      "height": 60
+    },
+    "m_conf": {
+      "width": 140,
+      "height": 60
+    },
+    "m_seam": {
+      "width": 140,
+      "height": 70
+    },
+    "m_secure": {
+      "width": 140,
+      "height": 70
+    },
+    "m_run": {
+      "width": 140,
+      "height": 60
+    },
+    "m_splitT": {
+      "width": 140,
+      "height": 60
+    },
+    "m_g7": {
+      "width": 140,
+      "height": 60
+    },
+    "m_ref": {
+      "width": 140,
+      "height": 60
+    },
+    "m_take": {
+      "width": 140,
+      "height": 60
+    },
+    "m_mark": {
+      "width": 140,
+      "height": 60
+    },
+    "m_result": {
+      "width": 140,
+      "height": 60
+    },
+    "m_sg9": {
+      "width": 140,
+      "height": 70
+    },
+    "m_calc": {
+      "width": 140,
+      "height": 60
+    },
+    "m_sg12": {
+      "width": 140,
+      "height": 70
+    },
+    "m_sg11": {
+      "width": 140,
+      "height": 70
+    },
+    "m_sg10": {
+      "width": 140,
+      "height": 70
+    },
+    "m_decl": {
+      "width": 140,
+      "height": 60
+    },
+    "m_stock": {
+      "width": 140,
+      "height": 60
+    },
+    "m_fopt": {
+      "width": 140,
+      "height": 60
+    },
+    "m_settle": {
+      "width": 140,
+      "height": 60
+    },
+    "m_notify": {
+      "width": 140,
+      "height": 60
+    },
+    "m_deduct": {
+      "width": 140,
+      "height": 60
+    },
+    "m_audit": {
+      "width": 140,
+      "height": 70
+    },
+    "m_effort": {
+      "width": 140,
+      "height": 70
+    },
+    "m_outage": {
+      "width": 140,
+      "height": 60
+    },
+    "p_g6": {
+      "width": 140,
+      "height": 60
+    },
+    "p_stock": {
+      "width": 140,
+      "height": 60
+    },
+    "p_opts": {
+      "width": 140,
+      "height": 60
+    },
+    "p_g5": {
+      "width": 140,
+      "height": 60
+    },
+    "p_sg8": {
+      "width": 140,
+      "height": 70
+    },
+    "p_income": {
+      "width": 140,
+      "height": 60
+    },
+    "p_sell": {
+      "width": 140,
+      "height": 60
+    },
+    "p_sg7": {
+      "width": 140,
+      "height": 70
+    },
+    "p_root": {
+      "width": 140,
+      "height": 60
+    },
+    "D1": {
+      "width": 140,
+      "height": 60
+    },
+    "D2": {
+      "width": 140,
+      "height": 60
+    },
+    "D3": {
+      "width": 140,
+      "height": 60
+    },
+    "D9": {
+      "width": 140,
+      "height": 60
+    },
+    "D10": {
+      "width": 140,
+      "height": 60
+    },
+    "D4": {
+      "width": 140,
+      "height": 60
+    },
+    "D5": {
+      "width": 140,
+      "height": 70
+    },
+    "D6": {
+      "width": 140,
+      "height": 70
+    },
+    "D11": {
+      "width": 140,
+      "height": 60
+    },
+    "D12": {
+      "width": 140,
+      "height": 60
+    },
+    "D18": {
+      "width": 140,
+      "height": 60
+    },
+    "D15": {
+      "width": 140,
+      "height": 60
+    },
+    "D16": {
+      "width": 140,
+      "height": 70
+    },
+    "D17": {
+      "width": 140,
+      "height": 70
+    },
+    "D13": {
+      "width": 140,
+      "height": 60
+    },
+    "D14": {
+      "width": 140,
+      "height": 60
+    },
+    "D21": {
+      "width": 140,
+      "height": 60
+    },
+    "D20": {
+      "width": 140,
+      "height": 70
+    },
+    "D8": {
+      "width": 140,
+      "height": 70
+    },
+    "D19": {
+      "width": 140,
+      "height": 60
+    },
+    "ps": {
+      "collapsed": true
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Mon, 07 Dec 2026 23:30:00 GMT",
+  "diagram": {
+    "width": 3400,
+    "height": 2250,
+    "name": "UC2 SR model",
+    "customProperties": {
+      "Description": "Use Case 2 (Customer multi-vendor order, checkout and payment) Strategic Rationale model. D7 (Order fulfilled) is in the SD model only: fulfilment is outside Functionality 1 and 2. Tensions: T1 retries/pending hold hurt Seamless checkout but help Revenue protected; T2 settlement records help Traceable records but hurt Regulatory compliance (data minimisation); T3 keeping stock up to date hurts Little technical effort."
+    }
+  }
+}
