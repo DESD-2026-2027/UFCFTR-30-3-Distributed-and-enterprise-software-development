@@ -1,18 +1,39 @@
 {
   "components": [
     {
-      "text": "# Payment declined\n\nre-enter your payment details.",
+      "text": "# Payment declined\n\nYour payment was not accepted. Card details are handled by our payment provider; we never see or store your full card number.",
       "type": "text",
-      "id": "Field_intro"
+      "id": "Field_intro",
+      "layout": {
+        "row": "Row_14q5oku"
+      }
     },
     {
-      "label": "New card number",
-      "type": "textfield",
-      "id": "Field_card",
-      "key": "cardNumber",
+      "label": "Pay with",
+      "type": "select",
+      "id": "Field_payMethod",
+      "key": "paymentMethod",
+      "layout": {
+        "row": "Row_0gr6ifq",
+        "columns": null
+      },
       "validate": {
         "required": true
-      }
+      },
+      "values": [
+        {
+          "label": "Visa ending 4242",
+          "value": "visa-4242"
+        },
+        {
+          "label": "Mastercard ending 4444",
+          "value": "mc-4444"
+        },
+        {
+          "label": "Use a new card on the provider's secure page",
+          "value": "new-card"
+        }
+      ]
     }
   ],
   "type": "default",

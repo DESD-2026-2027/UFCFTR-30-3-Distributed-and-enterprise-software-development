@@ -12,7 +12,7 @@ The sprint backlog is the set of items from the [product backlog](product-backlo
 
 ## Sprint 1: Strategic Process Analysis and Project Setup
 
-**Sprint window:** 12 to 29 October 2026 (submission deadline: 29 October, 14:00)
+**Sprint window:** 12 to 29 October 2026 (submission deadline: 29 October, 14:00)<br>
 **Sprint goal:** Deliver a strategic BPMN model of the marketplace, a scoped pair of major functionalities, an initial product backlog and a sprint plan, with a clear repository history from every member.
 
 | Jira ID | Product backlog item | Task | Owner | Due | Status |
@@ -44,7 +44,7 @@ The sprint backlog is the set of items from the [product backlog](product-backlo
 
 ## Sprint 2: Operational BPMN, i* Models and Camunda
 
-**Sprint window:** 2 November to 19 November 2026 (sprint review on 19 November)
+**Sprint window:** 2 November to 19 November 2026 (sprint review on 19 November)<br>
 **Sprint goal:** Turn the strategic BPMN into operational BPMN for both functionalities, model the actors and their dependencies in i*, and run the processes in Camunda.
 
 | Jira ID | Product backlog item | Task | Owner | Due | Status |
@@ -61,6 +61,7 @@ The sprint backlog is the set of items from the [product backlog](product-backlo
 | KAN-37 | Functionality 1 | Camunda: deploy and test, with forms | Nour | 17 Nov | Done |
 | KAN-38 | Functionality 2 | Camunda: deploy and test, with forms and failure paths | Sadik | 17 Nov | Done |
 | KAN-31 | Traceability | Link the i* models, strategic BPMN and operational BPMN in `docs/traceability.md` | Nour | 17 Nov | Done |
+| KAN-50| Product backlog | Update the product backlog | Rayyan | 17 Nov | Done |
 
 ### Sprint 2 meetings
 
@@ -73,6 +74,26 @@ The sprint backlog is the set of items from the [product backlog](product-backlo
 
 ---
 
-## Sprint 3
+## Sprint 3: Camunda Automation, Service Tasks, Integration and Submission
 
-To be planned
+**Sprint window:** 23rd November to 10 December 2026 (submission deadline: 10 December, 14:00)<br>
+**Sprint goal:** Finish both operational processes as executable Camunda processes with working forms and service tasks, test them end to end, complete the legal, ethical, social and professional document, and submit a complete, auditable repository.
+
+| Jira ID | Product backlog item | Task | Owner | Due | Status |
+|---|---|---|---|---|---|
+| KAN-44 | Functionality 2 | Finish payment, settlement: added sub-processes, fixed default flows, tested the pending and cancelled path | Sadik | 8 Dec  | Done |
+| KAN-43 | Functionality 1 | Finish the marketplace order process in Camunda: fixed default flows, tested the timeouts and exception paths.| Nour | 8 Dec  | Done |
+| KAN-46 | Merge BPMNs | Merge the Functionality 1 and Functionality 2 BPMNs and test the handover from order to payment | Nour | 9 Dec  | Done |
+| KAN-45 | i* models | Update the i* SD and SR models using the feedback from the Sprint 2 review, and check them against the operational BPMN | Rayyan, Fares | 9 Dec  | Done |
+| KAN-47 | Traceability | Update `docs/traceability.md` with the final models | Nour | 9 Dec  | Done |
+| KAN-42 | Business rules | Update `docs/business-rules.md` to match the final models | Fares | 9 Dec  | Done |
+| KAN-40 | LESP | Write the legal, ethical, social and professional document for both functionalities | Rayyan | 9 Dec | Done |
+| KAN-49 | Project management | Update the sprint backlog, ReadMe.md and Jira | Sadik |  26 Nov | Done |
+
+### Sprint 3 meetings
+
+| Date | Type | Attendees | What we covered |
+|---|---|---|---|
+| 26 Nov 2026 | Online meeting | All | Discussed our Sprint 3 game plan: finishing both operational BPMNs in Camunda with sub-processes and fixed default flows, updating the i* models with the Sprint 2 feedback, and assigning the business rules, traceability and the legal, ethical, social and professional document. |
+| 8 Dec 2026 | Online meeting | All | Went through what we have done so far. Reviewed the BPMNs and agreed to merge them. Reviewed the legal, ethical, social and professional document and the other documents. |
+| 9 Dec 2026 | Online meeting | All | Completed the BPMN merge. Reviewed the legal, ethical, social and professional document and the other documents. |
