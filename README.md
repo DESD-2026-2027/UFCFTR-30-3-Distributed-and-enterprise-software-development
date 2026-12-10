@@ -4,34 +4,29 @@
 **Chosen use case**: Use Case 2, Customer Multi-Vendor Order, Checkout and Payment<br><br>
 Jira board: https://desd2026-2027.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none
 
-## Team and roles (subject to change)
+## Team and roles
 
-| Member | Role | Responsibilities | Main deliverables |
-|---|---|---|---|
-| **Nour** | Strategic BPMN and Scope | Marketplace pool of the strategic BPMN and the merge into one model; agreeing the two major functionalities with the module team | `docs/strategic-bpmn/`, `docs/functional-scope-proposal.md` |
-| **Rayyan** | Stakeholders and Backlog | Set up the GitHub repository and Jira board; stakeholder analysis; Customer and Producers pools of the strategic BPMN; user stories, priorities and product backlog | `docs/stakeholders.md`, `docs/product-backlog.md` |
-| **Fares** | Business Rules and Payment | Business rules for Use Case 2 (5% commission, retry on decline, payment outage handling); Payment Service pool of the strategic BPMN; simulated payment service setup | `docs/business-rules.md`, payment sandbox |
-| **Sadik** | Repository and Project Management | Managing the Jira board and GitHub repository (checking work is pushed, reviewed and merged correctly); branch protection; Logistics/Collection pool of the strategic BPMN; README; Sprint 1 plan; Contribution Matrix; shared data model (Sprint 2) | `README.md`, `docs/sprint-1-plan.md`, `docs/contribution-matrix.md`, `docs/data-model.md` |
+| Member | Role | What they did |
+|---|---|---|
+| **Nour** | Strategic BPMN, Scope and Functionality 1 | Marketplace pool and the merged strategic BPMN; functional scope proposal; Functionality 1 operational BPMN and forms in Camunda; merging the Functionality 1 and 2 models; traceability |
+| **Rayyan** | Stakeholders, Backlog and LESP | Set up the GitHub repository and Jira board; stakeholder analysis; Customer and Producers pools; user stories and product backlog; i* Strategic Rationale model for the Customer and Producer; legal, ethical, social and professional document |
+| **Fares** | Business Rules, Payment and i* | Business rules; Payment Service pool; i* Strategic Dependency model and Strategic Rationale model for the Marketplace and Payment Service |
+| **Sadik** | Repository, Project Management and Functionality 2 | Branch protection; Logistics/Collection pool; README; sprint backlog, Jira and Contribution Matrix; Functionality 2 operational BPMN, forms, Python job workers and tests |
 
 All members review each other's pull requests and take part in the sprint reviews.
+
+## What we did in each sprint
+
+**Sprint 1 (12 to 29 October): strategic analysis and setup.** Set up the repository and Jira board, agreed the scope (two functionalities), wrote the stakeholder analysis and business rules, drew the strategic BPMN pools and merged them into one model, and wrote the product backlog and a first Contribution Matrix.
+
+**Sprint 2 (2 to 19 November): operational BPMN and i\* models.** Built the Functionality 1 and Functionality 2 operational BPMN, built the i* Strategic Dependency and Strategic Rationale models, deployed and tested both processes in Camunda with forms and failure paths, simplified the strategic BPMN, and linked the models in the traceability file.
+
+**Sprint 3 (23 November to 10 December): finishing and integration.** Added sub-processes and fixed default flows in both operational BPMNs, wrote the Python service-task workers with unit tests, removed card details from the retry payment form, merged the Functionality 1 and 2 models, updated the i* models with the Sprint 2 feedback, updated the traceability file and business rules, and wrote the legal, ethical, social and professional document.
 
 ## Scope
 
 The strategic BPMN covers Use Case 2.
 
-
-## Repository structure
-
-- `docs/strategic-bpmn/`: strategic BPMN model (`.bpmn` plus image exports)
-- `docs/functional-scope-proposal.md`: the two major functionalities proposed to the module team
-- `docs/stakeholders.md`: stakeholder analysis
-- `docs/product-backlog.md`: product backlog
-- `docs/sprint-1-plan.md`: Sprint 1 plan
-- `docs/business-rules.md`: business rules for Use Case 2
-- `docs/contribution-matrix.md`: Contribution Matrix (updated as the sprints progress)
-- `docs/data-model.md`: shared data model (Sprint 2)
-
-Further folders (i* models, operational BPMN, Camunda forms, service task code) will be added as the sprints progress.
 
 ## How to open the diagrams
 
@@ -51,15 +46,11 @@ The module team will be added as collaborators at the end of the semester, as co
 - Everyone commits their own work under their own account.
 
 
-
-
-
-
-
-
-
 ## Generative AI Acknowledgement
 In line with UWE Bristol guidelines and the UFCFTR-30-3 Assessment Brief, **Google Antigravity (Gemini)** was used only to assist with executable code (`workers.js`), Camunda 8 FEEL/IO configuration, form formatting, and checking traceability consistency. All i* and BPMN models/diagrams were authored by the group in Camunda Modeler, and all code/logic has been reviewed, tested, and understood by the team.
 
+**Claude (Anthropic)** was used to help draft the written LESP evaluation in `docs/stakeholder-analysis.md` section 6, from the group's own requirements, models, BPMN, forms, worker code and repository history. The group reviewed, edited and agreed the final text. No i* or BPMN diagram was generated by AI; any i* model changes are made by the group in piStar.
+
 **Reference (UWE Harvard):**  
-Google (2026) *Antigravity (Gemini)* [Generative AI]. Accessed via desktop IDE (Accessed: 19 November 2026).
+Google (2026) *Antigravity (Gemini)* [Generative AI]. Accessed via desktop IDE (Accessed: 19 November 2026).  
+Anthropic (2026) *Claude* [Generative AI]. Accessed via Claude Code in VS Code (Accessed: 9 December 2026).
